@@ -18,8 +18,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:historyNote "This catalogue was was created in 2025 by the Geosemantics DWG"@en ;
     schema:codeRepository "https://github.com/opengeospatial/geosemantics-semantic-resources" ;
     schema:creator <https://defs.opengis.net/org/geosemantics-dwg> ;
-    schema:dateCreated "2025"^^xsd:gYear ;
-    schema:dateModified "2025-09-12"^^xsd:date ;
+    schema:dateCreated "2026-10-29"^^xsd:date ;
+    schema:dateModified "2026-10-29"^^xsd:date ;
     schema:description "The Open Geospatial Consortium's Geosemantics DWG's Semantic Web resources" ;
     schema:name "Geosemantics DWG Catalogue" ;
     schema:publisher <https://defs.opengis.net/org/ogc> ;
